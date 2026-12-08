@@ -1,29 +1,21 @@
-# RI-SEINGON LUXURY HOTEL — Website redesign concept
+# RI-SEINGON LUXURY HOTEL — DEVLYON redesign preview
 
-A premium, responsive hospitality website concept by DEVLYON.
+A premium, responsive independent website concept for RI-SEINGON LUXURY HOTEL, Akwanga, Nasarawa State.
 
-## Pages and experience
-This first release is a polished single-page experience with sections for the hotel, room categories, facilities, gallery, reservations and directions.
+## Preview
+This branch is intended for a GitHub Pages preview. Enable GitHub Pages in the repository settings and publish from the `preview-redesign-v2` branch, folder `/ (root)`. The expected project URL is:
+`https://trademonarchcodes.github.io/ri-seingon-luxury-hotel/`
 
 ## Run locally
-Open `index.html` in a browser. No build step or package installation is required.
+Open `index.html` in a modern browser. No build step or package installation is required.
 
-## Deployment
-Cloudflare Pages settings:
-- Framework preset: None
-- Build command: leave blank
-- Build output directory: /
-- Production branch: main
-
-## Important content notes
+## Content accuracy
 - This is an independent redesign demonstration, not an authorized replacement of the hotel's current website.
-- Hotel photos are illustrative stock photography and must be replaced with approved RI-SEINGON photographs before official launch.
-- Room categories and facilities are based on public listings; management must confirm current details.
-- Room rates are intentionally not invented. Guests are invited to request current rates.
-- Reservation forms send enquiries to the hotel's published WhatsApp number. They do not confirm availability, payment or a booking.
-
-## Contact
-RI-SEINGON LUXURY HOTEL: +234 807 204 8520
-Wamba Road, opposite AEDC Office, Akwanga, Nasarawa State, Nigeria.
+- Photography is illustrative stock imagery and must be replaced with management-approved hotel photos before official use.
+- Room categories and listed amenities are based on public-facing information and must be confirmed by management.
+- Room rates are not invented; guests are directed to enquire.
+- The WhatsApp form sends an enquiry only. It does not confirm a booking or availability.
+- Address: Wamba Road, opposite AEDC Office, Akwanga, Nasarawa State, Nigeria.
+- Phone/WhatsApp: +234 807 204 8520
 
 Designed & Developed by DEVLYON — https://devlyon.pages.dev/
